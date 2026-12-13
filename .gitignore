@@ -1,0 +1,25 @@
+# Secrets: never commit keys
+.env
+.env.*
+!.env.example
+.secrets/
+*.key
+*.pem
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+
+# Logs and local output
+*.log

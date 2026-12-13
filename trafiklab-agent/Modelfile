@@ -1,0 +1,4 @@
+FROM qwen3:4b-instruct
+# Run on the CPU.
+PARAMETER num_gpu 0
+PARAMETER num_ctx 8192
